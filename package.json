@@ -1,0 +1,24 @@
+{
+  "name": "babagang",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:user": "npm run dev --workspace=user-service",
+    "dev:post": "npm run dev --workspace=post-service",
+    "dev:chat": "npm run dev --workspace=chat-service",
+    "dev:notification": "npm run dev --workspace=notification-service",
+    "dev:gateway": "npm run dev --workspace=api-gateway",
+    "dev:socket": "npm run dev --workspace=socket-service",
+    "dev:story": "npm run dev --workspace=story-service",
+    "dev:media": "npm run dev --workspace=media-service",
+    "dev": "concurrently \"npm run dev:user\" \"npm run dev:post\" \"npm run dev:notification\" \"npm run dev:gateway\" \"npm run dev:socket\" \"npm run dev:story\" \"npm run dev:media\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

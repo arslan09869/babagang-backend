@@ -1,0 +1,23 @@
+{
+  "name": "socket-service",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "@packages/auth": "*",
+    "@packages/common": "*",
+    "@packages/db": "*",
+    "@packages/rabbitmq": "*",
+    "@packages/redis": "*",
+    "dotenv": "^17.4.1",
+    "jsonwebtoken": "^9.0.3",
+    "socket.io": "^4.8.3",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

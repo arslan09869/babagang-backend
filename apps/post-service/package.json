@@ -1,0 +1,31 @@
+{
+  "name": "post-service",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "@fastify/helmet": "^13.0.2",
+    "@fastify/multipart": "^10.0.0",
+    "@packages/auth": "*",
+    "@packages/common": "*",
+    "@packages/db": "*",
+    "@packages/rabbitmq": "*",
+    "@packages/redis": "*",
+    "cloudinary": "^2.9.0",
+    "dotenv": "^17.4.1",
+    "fastify": "^5.8.4",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

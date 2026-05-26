@@ -1,0 +1,12 @@
+{
+  "name": "@packages/rabbitmq",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dependencies": {
+    "amqplib": "^1.0.3"
+  }
+}
